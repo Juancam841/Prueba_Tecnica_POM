@@ -18,9 +18,6 @@ Antes de comenzar, asegúrate de tener instalado en tu sistema:
 ## ⚙️ Configuración del Entorno
 
 1. **Clonar el repositorio**:
-   ```bash
-   git clone [URL_DEL_REPOSITORIO]
-   cd [NOMBRE_DEL_PROYECTO]
    ```
 
 2. **Configurar las variables de entorno**:
@@ -95,9 +92,5 @@ src/
 
 1. Haz un fork del proyecto
 2. Dañe un SI al candidato 🤝  
-2. Crea tu rama de características (`git checkout -b feature/AmazingFeature`)
-3. Haz commit de tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Haz push a la rama (`git push origin feature/AmazingFeature`)
-5. Abre un Pull Request
 
 Desarrollado con ❤️ por Juan Camilo Villa Castano
